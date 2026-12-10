@@ -1,0 +1,14 @@
+[
+    {
+        "id": "E001",
+        "account_id": "ACC001",
+        "entry_type": "credit",
+        "amount": 1000.00
+    },
+    {
+        "id": "E002",
+        "account_id": "ACC002",
+        "entry_type": "debit",
+        "amount": 500.00
+    }
+]

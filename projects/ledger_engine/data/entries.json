@@ -1,0 +1,38 @@
+[
+    {
+        "id": "E001",
+        "account_id": "ACC001",
+        "entry_type": "credit",
+        "amount": 1000.00
+    },
+    {
+        "id": "E002",
+        "account_id": "ACC002",
+        "entry_type": "credit",
+        "amount": 500.00
+    },
+    {
+        "id": "E003",
+        "account_id": "ACC001",
+        "entry_type": "debit",
+        "amount": 200.00
+    },
+    {
+        "id": "E004",
+        "account_id": "ACC002",
+        "entry_type": "debit",
+        "amount": 700.00
+    },
+    {
+        "id": "E005",
+        "account_id": "ACC001",
+        "entry_type": "credit",
+        "amount": 300.00
+    },
+    {
+        "id": "E001",
+        "account_id": "ACC001",
+        "entry_type": "credit",
+        "amount": 999.00
+    }
+]
